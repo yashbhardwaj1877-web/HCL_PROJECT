@@ -1,0 +1,606 @@
+student_id,student_name,department,semester,subject,marks_obtained,maximum_marks,exam_status
+STU1001,Sai Saxena,CSE,3,Data Structures,96.0,100,Present
+STU1001,Sai Saxena,CSE,3,Digital Logic Design,95.0,100,Present
+STU1001,Sai Saxena,CSE,3,Discrete Mathematics,97.0,100,Present
+STU1001,Sai Saxena,CSE,3,Object Oriented Programming,96.0,100,Present
+STU1001,Sai Saxena,CSE,3,Computer Organization,96.0,100,Present
+STU1002,Aditi Pandey,CSE,3,Data Structures,71.0,100,Present
+STU1002,Aditi Pandey,CSE,3,Digital Logic Design,70.0,100,Present
+STU1002,Aditi Pandey,CSE,3,Discrete Mathematics,97.0,100,Present
+STU1002,Aditi Pandey,CSE,3,Object Oriented Programming,98.0,100,Present
+STU1002,Aditi Pandey,CSE,3,Computer Organization,81.0,100,Present
+STU1003,Myra Jain,CSE,3,Data Structures,95.0,100,Present
+STU1003,Myra Jain,CSE,3,Digital Logic Design,72.0,100,Present
+STU1003,Myra Jain,CSE,3,Discrete Mathematics,74.0,100,Present
+STU1003,Myra Jain,CSE,3,Object Oriented Programming,88.0,100,Present
+STU1003,Myra Jain,CSE,3,Computer Organization,78.0,100,Present
+STU1004,Sai Kulkarni,CSE,3,Data Structures,75.0,100,Present
+STU1004,Sai Kulkarni,CSE,3,Digital Logic Design,79.0,100,Present
+STU1004,Sai Kulkarni,CSE,3,Discrete Mathematics,89.0,100,Present
+STU1004,Sai Kulkarni,CSE,3,Object Oriented Programming,77.0,100,Present
+STU1004,Sai Kulkarni,CSE,3,Computer Organization,82.0,100,Present
+STU1005,Pranav Gupta,CSE,3,Data Structures,82.0,100,Present
+STU1005,Pranav Gupta,CSE,3,Digital Logic Design,80.0,100,Present
+STU1005,Pranav Gupta,CSE,3,Discrete Mathematics,84.0,100,Present
+STU1005,Pranav Gupta,CSE,3,Object Oriented Programming,82.0,100,Present
+STU1005,Pranav Gupta,CSE,3,Computer Organization,82.0,100,Present
+STU1006,Pooja Bose,CSE,3,Data Structures,77.0,100,Present
+STU1006,Pooja Bose,CSE,3,Digital Logic Design,89.0,100,Present
+STU1006,Pooja Bose,CSE,3,Discrete Mathematics,84.0,100,Present
+STU1006,Pooja Bose,CSE,3,Object Oriented Programming,86.0,100,Present
+STU1006,Pooja Bose,CSE,3,Computer Organization,98.0,100,Present
+STU1007,Tushar Bansal,CSE,3,Data Structures,95.0,100,Present
+STU1007,Tushar Bansal,CSE,3,Digital Logic Design,82.0,100,Present
+STU1007,Tushar Bansal,CSE,3,Discrete Mathematics,77.0,100,Present
+STU1007,Tushar Bansal,CSE,3,Object Oriented Programming,81.0,100,Present
+STU1007,Tushar Bansal,CSE,3,Computer Organization,85.0,100,Present
+STU1008,Varun Saxena,CSE,3,Data Structures,72.0,100,Present
+STU1008,Varun Saxena,CSE,3,Digital Logic Design,82.0,100,Present
+STU1008,Varun Saxena,CSE,3,Discrete Mathematics,83.0,100,Present
+STU1008,Varun Saxena,CSE,3,Object Oriented Programming,99.0,100,Present
+STU1008,Varun Saxena,CSE,3,Computer Organization,98.0,100,Present
+STU1009,,CSE,3,Data Structures,74.0,100,Present
+STU1009,Sneha Patel,CSE,3,Digital Logic Design,64.0,100,Present
+STU1009,Sneha Patel,CSE,3,Discrete Mathematics,71.0,100,Present
+STU1009,Sneha Patel,CSE,3,Object Oriented Programming,80.0,100,Present
+STU1009,Sneha Patel,CSE,3,Computer Organization,88.0,100,Present
+STU1010,Priya Pandey,CSE,3,Data Structures,66.0,100,Present
+STU1010,Priya Pandey,CSE,3,Digital Logic Design,53.0,100,Present
+STU1010,Priya Pandey,CSE,3,Discrete Mathematics,71.0,100,Present
+STU1010,Priya Pandey,CSE,3,Object Oriented Programming,63.0,100,Present
+STU1010,Priya Pandey,CSE,3,Computer Organization,67.0,100,Present
+STU1011,Sneha Agarwal,CSE,3,Data Structures,64.0,100,Present
+STU1011,Sneha Agarwal,CSE,3,Digital Logic Design,49.0,100,Present
+STU1011,Sneha Agarwal,CSE,3,Discrete Mathematics,52.0,100,Present
+STU1011,Sneha Agarwal,CSE,3,Object Oriented Programming,84.0,100,Present
+STU1011,Sneha Agarwal,CSE,3,Computer Organization,54.0,100,Present
+STU1012,Shaurya Sinha,CSE,3,Data Structures,85.0,100,Present
+STU1012,Shaurya Sinha,CSE,3,Digital Logic Design,95.0,100,Present
+STU1012,Shaurya Sinha,CSE,3,Discrete Mathematics,58.0,100,Present
+STU1012,Shaurya Sinha,CSE,3,Object Oriented Programming,65.0,100,Present
+STU1012,Shaurya Sinha,CSE,3,Computer Organization,72.0,100,Present
+STU1013,Deepak Yadav,CSE,3,Data Structures,83.0,100,Present
+STU1013,Deepak Yadav,CSE,3,Digital Logic Design,90.0,100,Present
+STU1013,Deepak Yadav,CSE,3,Discrete Mathematics,99.0,100,Present
+STU1013,Deepak Yadav,CSE,3,Object Oriented Programming,96.0,100,Present
+STU1013,Deepak Yadav,CSE,3,Computer Organization,88.0,100,Present
+STU1014,Kiara Bhat,CSE,3,Data Structures,69.0,100,Present
+STU1014,Kiara Bhat,CSE,3,Digital Logic Design,80.0,100,Present
+STU1014,Kiara Bhat,CSE,3,Discrete Mathematics,,100,Absent
+STU1014,Kiara Bhat,CSE,3,Object Oriented Programming,84.0,100,Present
+STU1014,Kiara Bhat,CSE,3,Computer Organization,77.0,100,Present
+STU1015,Neha Pandey,CSE,3,Data Structures,98.0,100,Present
+STU1015,Neha Pandey,CSE,3,Digital Logic Design,90.0,100,Present
+STU1015,Neha Pandey,CSE,3,Discrete Mathematics,92.0,100,Present
+STU1015,Neha Pandey,CSE,3,Object Oriented Programming,89.0,100,Present
+STU1015,Neha Pandey,CSE,3,Computer Organization,89.0,100,Present
+STU1016,Anika Mehta,CSE,4,Database Management Systems,91.0,100,Present
+STU1016,Anika Mehta,CSE,4,Operating Systems,90.0,100,Present
+STU1016,Anika Mehta,CSE,4,Design & Analysis of Algorithms,92.0,100,Present
+STU1016,Anika Mehta,CSE,4,Computer Networks,91.0,100,Present
+STU1016,Anika Mehta,CSE,4,Software Engineering,91.0,100,Present
+STU1017,Sai Malhotra,CSE,4,Database Management Systems,63.0,100,Present
+STU1017,Sai Malhotra,CSE,4,Operating Systems,84.0,100,Present
+STU1017,Sai Malhotra,CSE,4,Design & Analysis of Algorithms,76.0,100,Present
+STU1017,Sai Malhotra,CSE,4,Computer Networks,78.0,100,Present
+STU1017,Sai Malhotra,CSE,4,Software Engineering,57.0,100,Present
+STU1018,Simran Verma,CSE,4,Database Management Systems,97.0,100,Present
+STU1018,Simran Verma,CSE,4,Operating Systems,-12.0,100,Present
+STU1018,Simran Verma,CSE,4,Design & Analysis of Algorithms,89.0,100,Present
+STU1018,Simran Verma,CSE,4,Computer Networks,95.0,100,Present
+STU1018,Simran Verma,CSE,4,Software Engineering,93.0,100,Present
+STU1019,Swati Bhat,CSE,4,Database Management Systems,,100,Present
+STU1019,Swati Bhat,CSE,4,Operating Systems,82.0,100,Present
+STU1019,Swati Bhat,CSE,4,Design & Analysis of Algorithms,86.0,100,Present
+STU1019,Swati Bhat,CSE,4,Computer Networks,98.0,100,Present
+STU1019,Swati Bhat,CSE,4,Software Engineering,62.0,100,Present
+STU1020,Yash Chauhan,CSE,4,Database Management Systems,82.0,100,Present
+STU1020,Yash Chauhan,CSE,4,Operating Systems,84.0,100,Present
+STU1020,Yash Chauhan,CSE,4,Design & Analysis of Algorithms,78.0,100,Present
+STU1020,Yash Chauhan,CSE,4,Computer Networks,65.0,100,Present
+STU1020,Yash Chauhan,CSE,4,Software Engineering,84.0,100,Present
+STU1021,Ishaan Bansal,CSE,4,Database Management Systems,34.0,100,Present
+STU1021,Ishaan Bansal,CSE,4,Operating Systems,38.0,100,Present
+STU1021,Ishaan Bansal,CSE,4,Design & Analysis of Algorithms,31.0,100,Present
+STU1021,Ishaan Bansal,CSE,4,Computer Networks,36.0,100,Present
+STU1021,Ishaan Bansal,CSE,4,Software Engineering,35.0,100,Present
+STU1022,Rahul Iyer,CSE,4,Database Management Systems,89.0,100,Present
+STU1022,Rahul Iyer,,4,Operating Systems,83.0,100,Present
+STU1022,Rahul Iyer,CSE,4,Design & Analysis of Algorithms,93.0,100,Present
+STU1022,Rahul Iyer,CSE,4,Computer Networks,88.0,100,Present
+STU1022,Rahul Iyer,CSE,4,Software Engineering,81.0,100,Present
+STU1023,Arjun Bose,CSE,4,Database Management Systems,97.0,100,Present
+STU1023,Arjun Bose,CSE,4,Operating Systems,99.0,100,Present
+STU1023,Arjun Bose,CSE,4,Design & Analysis of Algorithms,90.0,100,Present
+STU1023,Arjun Bose,CSE,4,Computer Networks,94.0,100,Present
+STU1023,Arjun Bose,CSE,4,Software Engineering,87.0,100,Present
+STU1024,Pari Chopra,CSE,4,Database Management Systems,80.0,100,Present
+STU1024,Pari Chopra,CSE,4,Operating Systems,98.0,100,Present
+STU1024,Pari Chopra,CSE,4,Design & Analysis of Algorithms,89.0,100,Present
+STU1024,Pari Chopra,CSE,4,Computer Networks,99.0,100,Present
+STU1024,Pari Chopra,CSE,4,Software Engineering,97.0,100,Present
+STU1025,Manish Saxena,CSE,4,Database Management Systems,99.0,100,Present
+STU1025,Manish Saxena,CSE,4,Operating Systems,79.0,100,Present
+STU1025,Manish Saxena,CSE,4,Design & Analysis of Algorithms,92.0,100,Present
+STU1025,Manish Saxena,CSE,4,Computer Networks,82.0,100,Present
+STU1025,Manish Saxena,CSE,4,Software Engineering,88.0,100,Present
+STU1026,Gaurav Kumar,CSE,4,Database Management Systems,82.0,100,Present
+STU1026,Gaurav Kumar,CSE,4,Operating Systems,70.0,100,Present
+STU1026,Gaurav Kumar,CSE,4,Design & Analysis of Algorithms,68.0,100,Present
+STU1026,Gaurav Kumar,CSE,4,Computer Networks,77.0,100,Present
+STU1026,Gaurav Kumar,CSE,4,Software Engineering,66.0,100,Present
+STU1027,Diya Tiwari,CSE,4,Database Management Systems,75.0,100,Present
+STU1027,Diya Tiwari,CSE,4,Operating Systems,83.0,100,Present
+STU1027,Diya Tiwari,CSE,4,Design & Analysis of Algorithms,78.0,100,Present
+STU1027,Diya Tiwari,CSE,4,Computer Networks,52.0,100,Present
+STU1027,Diya Tiwari,CSE,4,Software Engineering,75.0,100,Present
+STU1028,Riya Verma,CSE,4,Database Management Systems,0.0,100,Absent
+STU1028,Riya Verma,CSE,4,Operating Systems,,100,Absent
+STU1028,Riya Verma,CSE,4,Design & Analysis of Algorithms,,100,Absent
+STU1028,Riya Verma,CSE,4,Computer Networks,,100,Absent
+STU1028,Riya Verma,CSE,4,Software Engineering,,100,Absent
+STU1029,Neha Singh,CSE,4,Database Management Systems,81.0,100,Present
+STU1029,Neha Singh,CSE,4,Operating Systems,71.0,100,Present
+STU1029,Neha Singh,CSE,4,Design & Analysis of Algorithms,76.0,100,Present
+STU1029,Neha Singh,CSE,4,Computer Networks,63.0,100,Present
+STU1029,Neha Singh,CSE,4,Software Engineering,75.0,100,Present
+STU1030,Tushar Kulkarni,CSE,4,Database Management Systems,92.0,100,Present
+STU1030,Tushar Kulkarni,CSE,4,Operating Systems,92.0,100,Present
+STU1030,Tushar Kulkarni,CSE,4,Design & Analysis of Algorithms,92.0,100,Present
+STU1030,Tushar Kulkarni,CSE,4,Computer Networks,82.0,100,Present
+STU1030,Tushar Kulkarni,CSE,4,Software Engineering,89.0,100,Present
+STU1031,Sakshi Bansal,ECE,3,Signals and Systems,94.0,100,Present
+STU1031,Sakshi Bansal,ECE,3,Electronic Devices,93.0,100,Present
+STU1031,Sakshi Bansal,ECE,3,Network Analysis,95.0,100,Present
+STU1031,Sakshi Bansal,ECE,3,Digital Electronics,94.0,100,Present
+STU1031,Sakshi Bansal,ECE,3,Engineering Mathematics III,94.0,100,Present
+STU1032,Diya Bose,ECE,3,Signals and Systems,72.0,100,Present
+STU1032,Diya Bose,ECE,3,Electronic Devices,81.0,100,Present
+STU1032,Diya Bose,ECE,3,Network Analysis,87.0,100,Present
+STU1032,Diya Bose,ECE,3,Digital Electronics,79.0,100,Present
+STU1032,Diya Bose,ECE,3,Engineering Mathematics III,91.0,100,Present
+STU1033,Kiara Nair,ECE,3,Signals and Systems,92.0,100,Present
+STU1033,Kiara Nair,ECE,3,Electronic Devices,89.0,100,Present
+STU1033,Kiara Nair,ECE,3,Network Analysis,99.0,100,Present
+STU1033,Kiara Nair,ECE,3,Digital Electronics,82.0,100,Present
+STU1033,Kiara Nair,ECE,3,Engineering Mathematics III,999.0,100,Present
+STU1034,Muskan Agarwal,ECE,3,Signals and Systems,86.0,100,Present
+STU1034,Muskan Agarwal,ECE,3,Electronic Devices,91.0,100,Present
+STU1034,Muskan Agarwal,ECE,3,Network Analysis,99.0,100,Present
+STU1034,Muskan Agarwal,ECE,3,Digital Electronics,76.0,100,Present
+STU1034,Muskan Agarwal,ECE,3,Engineering Mathematics III,79.0,100,Present
+STU1035,Arjun Tiwari,ECE,3,Signals and Systems,59.0,100,Present
+STU1035,Arjun Tiwari,ECE,3,Electronic Devices,70.0,100,Present
+STU1035,Arjun Tiwari,ECE,3,Network Analysis,71.0,100,Present
+STU1035,Arjun Tiwari,ECE,3,Digital Electronics,69.0,100,Present
+STU1035,Arjun Tiwari,ECE,3,Engineering Mathematics III,54.0,100,Present
+STU1036,Abhishek Kumar,ECE,3,Signals and Systems,52.0,100,Present
+STU1036,Abhishek Kumar,ECE,3,Electronic Devices,47.0,100,Present
+STU1036,Abhishek Kumar,ECE,3,Network Analysis,56.0,100,Present
+STU1036,Abhishek Kumar,ECE,3,Digital Electronics,58.0,100,Present
+STU1036,Abhishek Kumar,ECE,3,Engineering Mathematics III,53.0,100,Present
+STU1037,Anika Patel,ECE,3,Signals and Systems,92.0,100,Present
+STU1037,Anika Patel,ECE,3,Electronic Devices,94.0,100,Present
+STU1037,Anika Patel,ECE,3,Network Analysis,83.0,100,Present
+STU1037,Anika Patel,ECE,3,Digital Electronics,88.0,100,Present
+STU1037,Anika Patel,ECE,3,Engineering Mathematics III,91.0,100,Present
+STU1038,Nikhil Tiwari,ECE,3,Signals and Systems,84.0,100,Present
+STU1038,Nikhil Tiwari,ECE,3,Electronic Devices,93.0,100,Present
+STU1038,Nikhil Tiwari,ECE,3,Network Analysis,86.0,100,Present
+STU1038,Nikhil Tiwari,ECE,3,Digital Electronics,87.0,100,Present
+STU1038,Nikhil Tiwari,ECE,3,Engineering Mathematics III,95.0,100,Present
+STU1039,Kunal Mehta,ECE,3,Signals and Systems,54.0,100,Present
+STU1039,Kunal Mehta,ECE,3,Electronic Devices,52.0,100,Present
+STU1039,Kunal Mehta,ECE,3,Network Analysis,44.0,100,Present
+STU1039,Kunal Mehta,ECE,3,Digital Electronics,59.0,100,Present
+STU1039,Kunal Mehta,ECE,3,Engineering Mathematics III,72.0,100,Present
+STU1040,Kavya Kulkarni,ECE,3,Signals and Systems,87.0,100,Present
+STU1040,Kavya Kulkarni,ECE,3,Electronic Devices,95.0,100,Present
+STU1040,Kavya Kulkarni,ECE,3,Network Analysis,97.0,100,Present
+STU1040,Kavya Kulkarni,ECE,3,Digital Electronics,84.0,100,Present
+STU1040,Kavya Kulkarni,ECE,3,Engineering Mathematics III,97.0,100,Present
+STU1041,Bhavna Pandey,ECE,3,Signals and Systems,59.0,100,Present
+STU1041,Bhavna Pandey,ECE,3,Electronic Devices,61.0,100,Present
+STU1041,Bhavna Pandey,ECE,3,Network Analysis,53.0,100,Present
+STU1041,Bhavna Pandey,ECE,3,Digital Electronics,59.0,100,Present
+STU1041,Bhavna Pandey,ECE,3,Engineering Mathematics III,64.0,100,Present
+STU1042,Ishaan Bhat,ECE,3,Signals and Systems,99.0,100,Present
+STU1042,Ishaan Bhat,ECE,3,Electronic Devices,77.0,100,Present
+STU1042,Ishaan Bhat,ECE,3,Network Analysis,93.0,100,Present
+STU1042,Ishaan Bhat,ECE,3,Digital Electronics,80.0,100,Present
+STU1042,Ishaan Bhat,ECE,3,Engineering Mathematics III,94.0,100,Present
+STU1043,Meera Deshmukh,ECE,3,Signals and Systems,65.0,100,Present
+STU1043,Meera Deshmukh,ECE,3,Electronic Devices,89.0,100,Present
+STU1043,Meera Deshmukh,ECE,3,Network Analysis,76.0,100,Present
+STU1043,Meera Deshmukh,ECE,3,Digital Electronics,76.0,100,Present
+STU1043,Meera Deshmukh,ECE,3,Engineering Mathematics III,71.0,100,Present
+STU1044,Sai Nair,ECE,3,Signals and Systems,80.0,100,Present
+STU1044,Sai Nair,ECE,3,Electronic Devices,74.0,100,Present
+STU1044,Sai Nair,ECE,3,Network Analysis,,100,Absent
+STU1044,Sai Nair,ECE,3,Digital Electronics,79.0,100,Present
+STU1044,Sai Nair,ECE,3,Engineering Mathematics III,88.0,100,Present
+STU1045,Deepak Bhat,ECE,3,Signals and Systems,69.0,100,Present
+STU1045,Deepak Bhat,ECE,3,Electronic Devices,92.0,100,Present
+STU1045,Deepak Bhat,ECE,3,Network Analysis,79.0,100,Present
+STU1045,Deepak Bhat,ECE,3,Digital Electronics,92.0,100,Present
+STU1045,Deepak Bhat,ECE,3,Engineering Mathematics III,86.0,100,Present
+STU1046,Pari Bhat,ECE,4,Analog Circuits,69.0,100,Present
+STU1046,Pari Bhat,ECE,4,Microprocessors & Microcontrollers,84.0,100,Present
+STU1046,Pari Bhat,ECE,4,Electromagnetic Fields,85.0,100,Present
+STU1046,Pari Bhat,ECE,4,Control Systems,67.0,100,Present
+STU1046,Pari Bhat,ECE,4,Communication Theory,68.0,100,Present
+STU1047,Priya Agarwal,ECE,4,Analog Circuits,85.0,100,Present
+STU1047,Priya Agarwal,ECE,4,Microprocessors & Microcontrollers,96.0,100,Present
+STU1047,Priya Agarwal,ECE,4,Electromagnetic Fields,93.0,100,Present
+STU1047,Priya Agarwal,ECE,4,Control Systems,96.0,100,Present
+STU1047,Priya Agarwal,ECE,4,Communication Theory,85.0,100,Present
+STU1048,Simran Reddy,ECE,4,Analog Circuits,49.0,100,Present
+STU1048,Simran Reddy,ECE,4,Microprocessors & Microcontrollers,57.0,100,Present
+STU1048,Simran Reddy,ECE,4,Electromagnetic Fields,-5.0,100,Present
+STU1048,Simran Reddy,ECE,4,Control Systems,65.0,100,Present
+STU1048,Simran Reddy,ECE,4,Communication Theory,85.0,100,Present
+STU1049,Karthik Kulkarni,ECE,4,Analog Circuits,82.0,100,Present
+STU1049,Karthik Kulkarni,ECE,4,Microprocessors & Microcontrollers,94.0,100,Present
+STU1049,Karthik Kulkarni,ECE,4,Electromagnetic Fields,87.0,100,Present
+STU1049,Karthik Kulkarni,ECE,4,Control Systems,88.0,100,Present
+STU1049,Karthik Kulkarni,ECE,4,Communication Theory,93.0,100,Present
+STU1050,Nandini Singh,ECE,4,Analog Circuits,84.0,100,Present
+STU1050,Nandini Singh,ECE,4,Microprocessors & Microcontrollers,97.0,100,Present
+STU1050,Nandini Singh,ECE,4,Electromagnetic Fields,77.0,100,Present
+STU1050,Nandini Singh,ECE,4,Control Systems,87.0,100,Present
+STU1050,Nandini Singh,ECE,4,Communication Theory,99.0,100,Present
+STU1051,Mayank Kumar,ECE,4,Analog Circuits,28.0,100,Present
+STU1051,Mayank Kumar,ECE,4,Microprocessors & Microcontrollers,32.0,100,Present
+STU1051,Mayank Kumar,ECE,4,Electromagnetic Fields,35.0,100,Present
+STU1051,Mayank Kumar,ECE,4,Control Systems,29.0,100,Present
+STU1051,Mayank Kumar,ECE,4,Communication Theory,31.0,100,Present
+STU1052,Akash Sharma,ECE,4,Analog Circuits,79.0,100,Present
+STU1052,,ECE,4,Microprocessors & Microcontrollers,68.0,100,Present
+STU1052,Akash Sharma,ECE,4,Electromagnetic Fields,81.0,100,Present
+STU1052,Akash Sharma,ECE,4,Control Systems,85.0,100,Present
+STU1052,Akash Sharma,ECE,4,Communication Theory,78.0,100,Present
+STU1053,Abhishek Saxena,ECE,4,Analog Circuits,81.0,100,Present
+STU1053,Abhishek Saxena,ECE,4,Microprocessors & Microcontrollers,74.0,100,Present
+STU1053,Abhishek Saxena,ECE,4,Electromagnetic Fields,85.0,100,Present
+STU1053,Abhishek Saxena,ECE,4,Control Systems,61.0,100,Present
+STU1053,Abhishek Saxena,ECE,4,Communication Theory,74.0,100,Present
+STU1054,Navya Deshmukh,ECE,4,Analog Circuits,47.0,100,Present
+STU1054,Navya Deshmukh,ECE,4,Microprocessors & Microcontrollers,73.0,100,Present
+STU1054,Navya Deshmukh,ECE,4,Electromagnetic Fields,69.0,100,Present
+STU1054,Navya Deshmukh,ECE,4,Control Systems,54.0,100,Present
+STU1054,Navya Deshmukh,ECE,4,Communication Theory,47.0,100,Present
+STU1055,Yash Saxena,ECE,4,Analog Circuits,51.0,100,Present
+STU1055,Yash Saxena,ECE,4,Microprocessors & Microcontrollers,78.0,100,Present
+STU1055,Yash Saxena,ECE,4,Electromagnetic Fields,60.0,100,Present
+STU1055,Yash Saxena,ECE,4,Control Systems,51.0,100,Present
+STU1055,Yash Saxena,ECE,4,Communication Theory,60.0,100,Present
+STU1056,Kavya Pandey,ECE,4,Analog Circuits,59.0,100,Present
+STU1056,Kavya Pandey,ECE,4,Microprocessors & Microcontrollers,63.0,100,Present
+STU1056,Kavya Pandey,ECE,4,Electromagnetic Fields,61.0,100,Present
+STU1056,Kavya Pandey,ECE,4,Control Systems,69.0,100,Present
+STU1056,Kavya Pandey,ECE,4,Communication Theory,65.0,100,Present
+STU1057,Sneha Kapoor,ECE,4,Analog Circuits,76.0,100,Present
+STU1057,Sneha Kapoor,ECE,4,Microprocessors & Microcontrollers,90.0,100,Present
+STU1057,Sneha Kapoor,ECE,4,Electromagnetic Fields,97.0,100,Present
+STU1057,Sneha Kapoor,ECE,4,Control Systems,73.0,100,Present
+STU1057,Sneha Kapoor,ECE,4,Communication Theory,74.0,100,Present
+STU1058,Aditya Singh,ECE,4,Analog Circuits,91.0,100,Present
+STU1058,Aditya Singh,ECE,4,Microprocessors & Microcontrollers,99.0,100,Present
+STU1058,Aditya Singh,ECE,4,Electromagnetic Fields,89.0,100,Present
+STU1058,Aditya Singh,ECE,4,Control Systems,99.0,100,Present
+STU1058,Aditya Singh,ECE,4,Communication Theory,94.0,100,Present
+STU1059,Karthik Patel,ECE,4,Analog Circuits,,100,Absent
+STU1059,Karthik Patel,ECE,4,Microprocessors & Microcontrollers,,100,Absent
+STU1059,Karthik Patel,ECE,4,Electromagnetic Fields,,100,Absent
+STU1059,Karthik Patel,ECE,4,Control Systems,,100,Absent
+STU1059,Karthik Patel,ECE,4,Communication Theory,,100,Absent
+STU1060,Pari Kulkarni,ECE,4,Analog Circuits,71.0,100,Present
+STU1060,Pari Kulkarni,ECE,4,Microprocessors & Microcontrollers,61.0,100,Present
+STU1060,Pari Kulkarni,ECE,4,Electromagnetic Fields,76.0,100,Present
+STU1060,Pari Kulkarni,ECE,4,Control Systems,44.0,100,Present
+STU1060,Pari Kulkarni,ECE,4,Communication Theory,58.0,100,Present
+STU1061,Aditi Tiwari,IT,3,Data Structures & Algorithms,92.0,100,Present
+STU1061,Aditi Tiwari,IT,3,Discrete Structures,96.0,100,Present
+STU1061,Aditi Tiwari,IT,3,Web Technologies,94.0,100,Present
+STU1061,Aditi Tiwari,IT,3,Computer Architecture,95.0,100,Present
+STU1061,Aditi Tiwari,IT,3,Probability & Statistics,93.0,100,Present
+STU1062,Swati Malhotra,IT,3,Data Structures & Algorithms,75.0,100,Present
+STU1062,Swati Malhotra,IT,3,Discrete Structures,90.0,100,Present
+STU1062,Swati Malhotra,IT,3,Web Technologies,90.0,100,Present
+STU1062,Swati Malhotra,IT,3,Computer Architecture,87.0,100,Present
+STU1062,Swati Malhotra,IT,3,Probability & Statistics,89.0,100,Present
+STU1063,Arjun Bansal,IT,3,Data Structures & Algorithms,99.0,100,Present
+STU1063,Arjun Bansal,IT,3,Discrete Structures,82.0,100,Present
+STU1063,Arjun Bansal,IT,3,Web Technologies,80.0,100,Present
+STU1063,Arjun Bansal,IT,3,Computer Architecture,76.0,100,Present
+STU1063,Arjun Bansal,IT,3,Probability & Statistics,73.0,100,Present
+STU1064,Ishita Yadav,IT,3,Data Structures & Algorithms,59.0,100,Present
+STU1064,Ishita Yadav,IT,3,Discrete Structures,67.0,100,Present
+STU1064,Ishita Yadav,IT,3,Web Technologies,70.0,100,Present
+STU1064,Ishita Yadav,IT,3,Computer Architecture,68.0,100,Present
+STU1064,Ishita Yadav,IT,3,Probability & Statistics,60.0,100,Present
+STU1065,Kavya Malhotra,IT,3,Data Structures & Algorithms,81.0,100,Present
+STU1065,Kavya Malhotra,IT,3,Discrete Structures,83.0,100,Present
+STU1065,Kavya Malhotra,IT,3,Web Technologies,82.0,100,Present
+STU1065,Kavya Malhotra,IT,3,Computer Architecture,79.0,100,Present
+STU1065,Kavya Malhotra,IT,3,Probability & Statistics,85.0,100,Present
+STU1066,Abhishek Nair,IT,3,Data Structures & Algorithms,60.0,100,Present
+STU1066,Abhishek Nair,IT,3,Discrete Structures,63.0,100,Present
+STU1066,Abhishek Nair,IT,3,Web Technologies,53.0,100,Present
+STU1066,Abhishek Nair,IT,3,Computer Architecture,62.0,100,Present
+STU1066,Abhishek Nair,IT,3,Probability & Statistics,48.0,100,Present
+STU1067,Shruti Sharma,IT,3,Data Structures & Algorithms,99.0,100,Present
+STU1067,Shruti Sharma,IT,3,Discrete Structures,86.0,100,Present
+STU1067,Shruti Sharma,IT,3,Web Technologies,91.0,100,Present
+STU1067,Shruti Sharma,IT,3,Computer Architecture,66.0,100,Present
+STU1067,Shruti Sharma,IT,3,Probability & Statistics,77.0,100,Present
+STU1068,Ananya Pandey,IT,3,Data Structures & Algorithms,67.0,100,Present
+STU1068,Ananya Pandey,IT,3,Discrete Structures,83.0,100,Present
+STU1068,Ananya Pandey,IT,3,Web Technologies,95.0,100,Present
+STU1068,Ananya Pandey,IT,3,Computer Architecture,66.0,100,Present
+STU1068,Ananya Pandey,IT,3,Probability & Statistics,69.0,100,Present
+STU1069,Payal Mehta,IT,3,Data Structures & Algorithms,95.0,100,Present
+STU1069,Payal Mehta,IT,3,Discrete Structures,69.0,100,Present
+STU1069,Payal Mehta,IT,3,Web Technologies,,100,Present
+STU1069,Payal Mehta,IT,3,Computer Architecture,97.0,100,Present
+STU1069,Payal Mehta,IT,3,Probability & Statistics,66.0,100,Present
+STU1070,Yash Mishra,IT,3,Data Structures & Algorithms,69.0,100,Present
+STU1070,Yash Mishra,IT,3,Discrete Structures,69.0,100,Present
+STU1070,Yash Mishra,IT,3,Web Technologies,81.0,100,Present
+STU1070,Yash Mishra,IT,3,Computer Architecture,75.0,100,Present
+STU1070,Yash Mishra,IT,3,Probability & Statistics,57.0,100,Present
+STU1071,Garima Jain,IT,3,Data Structures & Algorithms,72.0,100,Present
+STU1071,Garima Jain,IT,3,Discrete Structures,89.0,100,Present
+STU1071,Garima Jain,IT,3,Web Technologies,71.0,100,Present
+STU1071,Garima Jain,IT,3,Computer Architecture,71.0,100,Present
+STU1071,Garima Jain,IT,3,Probability & Statistics,82.0,100,Present
+STU1072,Aditya Joshi,IT,3,Data Structures & Algorithms,94.0,100,Present
+STU1072,Aditya Joshi,IT,3,Discrete Structures,75.0,100,Present
+STU1072,Aditya Joshi,IT,3,Web Technologies,95.0,100,Present
+STU1072,Aditya Joshi,IT,3,Computer Architecture,81.0,100,Present
+STU1072,Aditya Joshi,IT,3,Probability & Statistics,92.0,100,Present
+STU1073,Mayank Verma,IT,3,Data Structures & Algorithms,80.0,100,Present
+STU1073,Mayank Verma,IT,3,Discrete Structures,68.0,100,Present
+STU1073,Mayank Verma,IT,3,Web Technologies,64.0,100,Present
+STU1073,Mayank Verma,IT,3,Computer Architecture,82.0,100,Present
+STU1073,Mayank Verma,IT,3,Probability & Statistics,78.0,100,Present
+STU1074,Swati Reddy,IT,3,Data Structures & Algorithms,93.0,100,Present
+STU1074,Swati Reddy,IT,3,Discrete Structures,76.0,100,Present
+STU1074,Swati Reddy,IT,3,Web Technologies,,100,Absent
+STU1074,Swati Reddy,IT,3,Computer Architecture,82.0,100,Present
+STU1074,Swati Reddy,IT,3,Probability & Statistics,74.0,100,Present
+STU1075,Sakshi Reddy,IT,3,Data Structures & Algorithms,79.0,100,Present
+STU1075,Sakshi Reddy,IT,3,Discrete Structures,80.0,100,Present
+STU1075,Sakshi Reddy,IT,3,Web Technologies,96.0,100,Present
+STU1075,Sakshi Reddy,IT,3,Computer Architecture,74.0,100,Present
+STU1075,Sakshi Reddy,IT,3,Probability & Statistics,62.0,100,Present
+STU1076,Pari Yadav,IT,4,Database Systems,39.0,100,Present
+STU1076,Pari Yadav,IT,4,Operating Systems,36.0,100,Present
+STU1076,Pari Yadav,IT,4,Python Programming,38.0,100,Present
+STU1076,Pari Yadav,IT,4,Data Communication,37.0,100,Present
+STU1076,Pari Yadav,IT,4,Software Project Management,35.0,100,Present
+STU1077,Ayaan Malhotra,IT,4,Database Systems,71.0,100,Present
+STU1077,Ayaan Malhotra,IT,4,Operating Systems,86.0,100,Present
+STU1077,Ayaan Malhotra,IT,4,Python Programming,86.0,100,Present
+STU1077,Ayaan Malhotra,IT,4,Data Communication,68.0,100,Present
+STU1077,Ayaan Malhotra,IT,4,Software Project Management,88.0,100,Present
+STU1078,Sneha Saxena,IT,4,Database Systems,108.0,100,Present
+STU1078,Sneha Saxena,IT,4,Operating Systems,90.0,100,Present
+STU1078,Sneha Saxena,IT,4,Python Programming,92.0,100,Present
+STU1078,Sneha Saxena,IT,4,Data Communication,99.0,100,Present
+STU1078,Sneha Saxena,IT,4,Software Project Management,77.0,100,Present
+STU1079,Garima Yadav,IT,4,Database Systems,85.0,100,Present
+STU1079,Garima Yadav,IT,4,Operating Systems,99.0,100,Present
+STU1079,Garima Yadav,IT,4,Python Programming,87.0,100,Present
+STU1079,Garima Yadav,IT,4,Data Communication,99.0,100,Present
+STU1079,Garima Yadav,IT,4,Software Project Management,78.0,100,Present
+STU1080,Kiara Mishra,IT,4,Database Systems,86.0,100,Present
+STU1080,Kiara Mishra,IT,4,Operating Systems,75.0,100,Present
+STU1080,Kiara Mishra,IT,4,Python Programming,85.0,100,Present
+STU1080,Kiara Mishra,IT,4,Data Communication,94.0,100,Present
+STU1080,Kiara Mishra,IT,4,Software Project Management,80.0,100,Present
+STU1081,Myra Bhat,IT,4,Database Systems,54.0,100,Present
+STU1081,Myra Bhat,IT,4,Operating Systems,46.0,100,Present
+STU1081,Myra Bhat,IT,4,Python Programming,51.0,100,Present
+STU1081,Myra Bhat,IT,4,Data Communication,53.0,100,Present
+STU1081,Myra Bhat,IT,4,Software Project Management,39.0,100,Present
+STU1082,Kunal Kumar,IT,4,Database Systems,68.0,100,Present
+STU1082,Kunal Kumar,IT,4,Operating Systems,59.0,100,Present
+STU1082,Kunal Kumar,IT,4,Python Programming,40.0,100,Present
+STU1082,Kunal Kumar,IT,4,Data Communication,71.0,100,Present
+STU1082,Kunal Kumar,IT,4,Software Project Management,66.0,100,Present
+STU1083,Ananya Sharma,IT,4,Database Systems,60.0,100,Present
+STU1083,Ananya Sharma,IT,4,Operating Systems,80.0,100,Present
+STU1083,Ananya Sharma,IT,4,Python Programming,75.0,100,Present
+STU1083,Ananya Sharma,,4,Data Communication,94.0,100,Present
+STU1083,Ananya Sharma,IT,4,Software Project Management,76.0,100,Present
+STU1084,Reyansh Gupta,IT,4,Database Systems,84.0,100,Present
+STU1084,Reyansh Gupta,IT,4,Operating Systems,93.0,100,Present
+STU1084,Reyansh Gupta,IT,4,Python Programming,91.0,100,Present
+STU1084,Reyansh Gupta,IT,4,Data Communication,96.0,100,Present
+STU1084,Reyansh Gupta,IT,4,Software Project Management,81.0,100,Present
+STU1085,Deepak Deshmukh,IT,4,Database Systems,74.0,100,Present
+STU1085,Deepak Deshmukh,IT,4,Operating Systems,86.0,100,Present
+STU1085,Deepak Deshmukh,IT,4,Python Programming,92.0,100,Present
+STU1085,Deepak Deshmukh,IT,4,Data Communication,74.0,100,Present
+STU1085,Deepak Deshmukh,IT,4,Software Project Management,75.0,100,Present
+STU1086,Nikhil Pandey,IT,4,Database Systems,69.0,100,Present
+STU1086,Nikhil Pandey,IT,4,Operating Systems,80.0,100,Present
+STU1086,Nikhil Pandey,IT,4,Python Programming,51.0,100,Present
+STU1086,Nikhil Pandey,IT,4,Data Communication,64.0,100,Present
+STU1086,Nikhil Pandey,IT,4,Software Project Management,64.0,100,Present
+STU1087,Varun Singh,IT,4,Database Systems,52.0,100,Present
+STU1087,Varun Singh,IT,4,Operating Systems,53.0,100,Present
+STU1087,Varun Singh,IT,4,Python Programming,59.0,100,Present
+STU1087,Varun Singh,IT,4,Data Communication,71.0,100,Present
+STU1087,Varun Singh,IT,4,Software Project Management,59.0,100,Present
+STU1088,Muskan Rao,IT,4,Database Systems,,100,Absent
+STU1088,Muskan Rao,IT,4,Operating Systems,,100,Absent
+STU1088,Muskan Rao,IT,4,Python Programming,,100,Absent
+STU1088,Muskan Rao,IT,4,Data Communication,,100,Absent
+STU1088,Muskan Rao,IT,4,Software Project Management,,100,Absent
+STU1089,Bhavna Singh,IT,4,Database Systems,85.0,100,Present
+STU1089,Bhavna Singh,IT,4,Operating Systems,80.0,100,Present
+STU1089,Bhavna Singh,IT,4,Python Programming,86.0,100,Present
+STU1089,Bhavna Singh,IT,4,Data Communication,70.0,100,Present
+STU1089,Bhavna Singh,IT,4,Software Project Management,80.0,100,Present
+STU1090,Riya Kulkarni,IT,4,Database Systems,72.0,100,Present
+STU1090,Riya Kulkarni,IT,4,Operating Systems,69.0,100,Present
+STU1090,Riya Kulkarni,IT,4,Python Programming,89.0,100,Present
+STU1090,Riya Kulkarni,IT,4,Data Communication,80.0,100,Present
+STU1090,Riya Kulkarni,IT,4,Software Project Management,74.0,100,Present
+STU1091,Riya Pandey,MECH,3,Engineering Thermodynamics,89.0,100,Present
+STU1091,Riya Pandey,MECH,3,Fluid Mechanics,93.0,100,Present
+STU1091,Riya Pandey,MECH,3,Strength of Materials,91.0,100,Present
+STU1091,Riya Pandey,MECH,3,Manufacturing Processes,90.0,100,Present
+STU1091,Riya Pandey,MECH,3,Engineering Mathematics III,92.0,100,Present
+STU1092,Ishaan Agarwal,MECH,3,Engineering Thermodynamics,89.0,100,Present
+STU1092,Ishaan Agarwal,MECH,3,Fluid Mechanics,72.0,100,Present
+STU1092,Ishaan Agarwal,MECH,3,Strength of Materials,72.0,100,Present
+STU1092,Ishaan Agarwal,MECH,3,Manufacturing Processes,86.0,100,Present
+STU1092,Ishaan Agarwal,MECH,3,Engineering Mathematics III,83.0,100,Present
+STU1093,Karthik Nair,MECH,3,Engineering Thermodynamics,81.0,100,Present
+STU1093,Karthik Nair,MECH,3,Fluid Mechanics,85.0,100,Present
+STU1093,Karthik Nair,MECH,3,Strength of Materials,84.0,100,Present
+STU1093,Karthik Nair,MECH,3,Manufacturing Processes,90.0,100,Present
+STU1093,Karthik Nair,MECH,3,Engineering Mathematics III,90.0,100,Present
+STU1094,Nikhil Chauhan,MECH,3,Engineering Thermodynamics,54.0,100,Present
+STU1094,Nikhil Chauhan,MECH,3,Fluid Mechanics,83.0,100,Present
+STU1094,Nikhil Chauhan,MECH,3,Strength of Materials,85.0,100,Present
+STU1094,Nikhil Chauhan,MECH,3,Manufacturing Processes,65.0,100,Present
+STU1094,Nikhil Chauhan,MECH,3,Engineering Mathematics III,57.0,100,Present
+STU1095,Shruti Iyer,MECH,3,Engineering Thermodynamics,93.0,100,Present
+STU1095,Shruti Iyer,MECH,3,Fluid Mechanics,99.0,100,Present
+STU1095,Shruti Iyer,MECH,3,Strength of Materials,89.0,100,Present
+STU1095,Shruti Iyer,MECH,3,Manufacturing Processes,81.0,100,Present
+STU1095,Shruti Iyer,MECH,3,Engineering Mathematics III,76.0,100,Present
+STU1096,Kritika Gupta,MECH,3,Engineering Thermodynamics,65.0,100,Present
+STU1096,Kritika Gupta,MECH,3,Fluid Mechanics,58.0,100,Present
+STU1096,Kritika Gupta,MECH,3,Strength of Materials,86.0,100,Present
+STU1096,Kritika Gupta,MECH,3,Manufacturing Processes,84.0,100,Present
+STU1096,Kritika Gupta,MECH,3,Engineering Mathematics III,78.0,100,Present
+STU1097,Ananya Patel,MECH,3,Engineering Thermodynamics,83.0,100,Present
+STU1097,Ananya Patel,MECH,3,Fluid Mechanics,81.0,100,Present
+STU1097,,MECH,3,Strength of Materials,79.0,100,Present
+STU1097,Ananya Patel,MECH,3,Manufacturing Processes,87.0,100,Present
+STU1097,Ananya Patel,MECH,3,Engineering Mathematics III,81.0,100,Present
+STU1098,Ananya Das,MECH,3,Engineering Thermodynamics,94.0,100,Present
+STU1098,Ananya Das,MECH,3,Fluid Mechanics,91.0,100,Present
+STU1098,Ananya Das,MECH,3,Strength of Materials,72.0,100,Present
+STU1098,Ananya Das,MECH,3,Manufacturing Processes,89.0,100,Present
+STU1098,Ananya Das,MECH,3,Engineering Mathematics III,83.0,100,Present
+STU1099,Diya Sinha,MECH,3,Engineering Thermodynamics,91.0,100,Present
+STU1099,Diya Sinha,MECH,3,Fluid Mechanics,92.0,100,Present
+STU1099,Diya Sinha,MECH,3,Strength of Materials,88.0,100,Present
+STU1099,Diya Sinha,MECH,3,Manufacturing Processes,78.0,100,Present
+STU1099,Diya Sinha,MECH,3,Engineering Mathematics III,88.0,100,Present
+STU1100,Anika Joshi,MECH,3,Engineering Thermodynamics,81.0,100,Present
+STU1100,Anika Joshi,MECH,3,Fluid Mechanics,70.0,100,Present
+STU1100,Anika Joshi,MECH,3,Strength of Materials,83.0,100,Present
+STU1100,Anika Joshi,MECH,3,Manufacturing Processes,80.0,100,Present
+STU1100,Anika Joshi,MECH,3,Engineering Mathematics III,68.0,100,Present
+STU1101,Gaurav Bose,MECH,3,Engineering Thermodynamics,25.0,100,Present
+STU1101,Gaurav Bose,MECH,3,Fluid Mechanics,30.0,100,Present
+STU1101,Gaurav Bose,MECH,3,Strength of Materials,28.0,100,Present
+STU1101,Gaurav Bose,MECH,3,Manufacturing Processes,34.0,100,Present
+STU1101,Gaurav Bose,MECH,3,Engineering Mathematics III,33.0,100,Present
+STU1102,Siddharth Saxena,MECH,3,Engineering Thermodynamics,85.0,100,Present
+STU1102,Siddharth Saxena,MECH,3,Fluid Mechanics,77.0,100,Present
+STU1102,Siddharth Saxena,MECH,3,Strength of Materials,85.0,100,Present
+STU1102,Siddharth Saxena,MECH,3,Manufacturing Processes,80.0,100,Present
+STU1102,Siddharth Saxena,MECH,3,Engineering Mathematics III,75.0,100,Present
+STU1103,Siddharth Deshmukh,MECH,3,Engineering Thermodynamics,86.0,100,Present
+STU1103,Siddharth Deshmukh,MECH,3,Fluid Mechanics,66.0,100,Present
+STU1103,Siddharth Deshmukh,MECH,3,Strength of Materials,81.0,100,Present
+STU1103,Siddharth Deshmukh,MECH,3,Manufacturing Processes,91.0,100,Present
+STU1103,Siddharth Deshmukh,MECH,3,Engineering Mathematics III,92.0,100,Present
+STU1104,Abhishek Pandey,MECH,3,Engineering Thermodynamics,86.0,100,Present
+STU1104,Abhishek Pandey,MECH,3,Fluid Mechanics,78.0,100,Present
+STU1104,Abhishek Pandey,MECH,3,Strength of Materials,,100,Absent
+STU1104,Abhishek Pandey,MECH,3,Manufacturing Processes,89.0,100,Present
+STU1104,Abhishek Pandey,MECH,3,Engineering Mathematics III,90.0,100,Present
+STU1105,Tushar Reddy,MECH,3,Engineering Thermodynamics,99.0,100,Present
+STU1105,Tushar Reddy,MECH,3,Fluid Mechanics,91.0,100,Present
+STU1105,Tushar Reddy,MECH,3,Strength of Materials,81.0,100,Present
+STU1105,Tushar Reddy,MECH,3,Manufacturing Processes,90.0,100,Present
+STU1105,Tushar Reddy,MECH,3,Engineering Mathematics III,94.0,100,Present
+STU1106,Arjun Gupta,MECH,4,Kinematics of Machinery,58.0,100,Present
+STU1106,Arjun Gupta,MECH,4,Heat Transfer,65.0,100,Present
+STU1106,Arjun Gupta,MECH,4,Applied Thermodynamics,58.0,100,Present
+STU1106,Arjun Gupta,MECH,4,Machine Drawing,57.0,100,Present
+STU1106,Arjun Gupta,MECH,4,Metrology & Instrumentation,66.0,100,Present
+STU1107,Pari Sinha,MECH,4,Kinematics of Machinery,78.0,100,Present
+STU1107,Pari Sinha,MECH,4,Heat Transfer,79.0,100,Present
+STU1107,Pari Sinha,MECH,4,Applied Thermodynamics,66.0,100,Present
+STU1107,Pari Sinha,MECH,4,Machine Drawing,72.0,100,Present
+STU1107,Pari Sinha,MECH,4,Metrology & Instrumentation,89.0,100,Present
+STU1108,Ayaan Pandey,MECH,4,Kinematics of Machinery,52.0,100,Present
+STU1108,Ayaan Pandey,MECH,4,Heat Transfer,55.0,100,Present
+STU1108,Ayaan Pandey,MECH,4,Applied Thermodynamics,72.0,100,Present
+STU1108,Ayaan Pandey,MECH,4,Machine Drawing,115.0,100,Present
+STU1108,Ayaan Pandey,MECH,4,Metrology & Instrumentation,70.0,100,Present
+STU1109,Rahul Mehta,MECH,4,Kinematics of Machinery,69.0,100,Present
+STU1109,Rahul Mehta,MECH,4,Heat Transfer,97.0,100,Present
+STU1109,Rahul Mehta,MECH,4,Applied Thermodynamics,99.0,100,Present
+STU1109,Rahul Mehta,MECH,4,Machine Drawing,83.0,100,Present
+STU1109,Rahul Mehta,MECH,4,Metrology & Instrumentation,90.0,100,Present
+STU1110,Varun Nair,MECH,4,Kinematics of Machinery,73.0,100,Present
+STU1110,Varun Nair,MECH,4,Heat Transfer,78.0,100,Present
+STU1110,Varun Nair,MECH,4,Applied Thermodynamics,94.0,100,Present
+STU1110,Varun Nair,MECH,4,Machine Drawing,98.0,100,Present
+STU1110,Varun Nair,MECH,4,Metrology & Instrumentation,78.0,100,Present
+STU1111,Akash Kapoor,MECH,4,Kinematics of Machinery,82.0,100,Present
+STU1111,Akash Kapoor,MECH,4,Heat Transfer,97.0,100,Present
+STU1111,Akash Kapoor,MECH,4,Applied Thermodynamics,80.0,100,Present
+STU1111,Akash Kapoor,MECH,4,Machine Drawing,82.0,100,Present
+STU1111,Akash Kapoor,MECH,4,Metrology & Instrumentation,85.0,100,Present
+STU1112,Neha Kumar,MECH,4,Kinematics of Machinery,99.0,100,Present
+STU1112,Neha Kumar,MECH,4,Heat Transfer,87.0,100,Present
+STU1112,Neha Kumar,MECH,4,Applied Thermodynamics,99.0,100,Present
+STU1112,Neha Kumar,MECH,4,Machine Drawing,90.0,100,Present
+STU1112,Neha Kumar,MECH,4,Metrology & Instrumentation,,100,Present
+STU1113,Anika Jain,MECH,4,Kinematics of Machinery,85.0,100,Present
+STU1113,Anika Jain,MECH,4,Heat Transfer,87.0,100,Present
+STU1113,Anika Jain,MECH,4,Applied Thermodynamics,85.0,100,Present
+STU1113,Anika Jain,MECH,4,Machine Drawing,87.0,100,Present
+STU1113,Anika Jain,MECH,4,Metrology & Instrumentation,88.0,100,Present
+STU1114,Vivaan Bansal,MECH,4,Kinematics of Machinery,75.0,100,Present
+STU1114,Vivaan Bansal,MECH,4,Heat Transfer,60.0,100,Present
+STU1114,Vivaan Bansal,MECH,4,Applied Thermodynamics,56.0,100,Present
+STU1114,Vivaan Bansal,MECH,4,Machine Drawing,68.0,100,Present
+STU1114,Vivaan Bansal,MECH,4,Metrology & Instrumentation,69.0,100,Present
+STU1115,Riya Deshmukh,MECH,4,Kinematics of Machinery,88.0,100,Present
+STU1115,Riya Deshmukh,MECH,4,Heat Transfer,68.0,100,Present
+STU1115,Riya Deshmukh,MECH,4,Applied Thermodynamics,76.0,100,Present
+STU1115,Riya Deshmukh,MECH,4,Machine Drawing,75.0,100,Present
+STU1115,Riya Deshmukh,MECH,4,Metrology & Instrumentation,80.0,100,Present
+STU1116,Aditi Mishra,MECH,4,Kinematics of Machinery,38.0,100,Present
+STU1116,Aditi Mishra,MECH,4,Heat Transfer,39.0,100,Present
+STU1116,Aditi Mishra,MECH,4,Applied Thermodynamics,37.0,100,Present
+STU1116,Aditi Mishra,MECH,4,Machine Drawing,40.0,100,Present
+STU1116,Aditi Mishra,MECH,4,Metrology & Instrumentation,37.0,100,Present
+STU1117,Dev Chauhan,MECH,4,Kinematics of Machinery,77.0,100,Present
+STU1117,Dev Chauhan,MECH,4,Heat Transfer,78.0,100,Present
+STU1117,Dev Chauhan,MECH,4,Applied Thermodynamics,78.0,100,Present
+STU1117,Dev Chauhan,MECH,4,Machine Drawing,81.0,100,Present
+STU1117,Dev Chauhan,MECH,4,Metrology & Instrumentation,87.0,100,Present
+STU1118,Krishna Kapoor,MECH,4,Kinematics of Machinery,67.0,100,Present
+STU1118,Krishna Kapoor,MECH,4,Heat Transfer,68.0,100,Present
+STU1118,Krishna Kapoor,MECH,4,Applied Thermodynamics,80.0,100,Present
+STU1118,Krishna Kapoor,MECH,4,Machine Drawing,89.0,100,Present
+STU1118,Krishna Kapoor,MECH,4,Metrology & Instrumentation,74.0,100,Present
+STU1119,Sai Yadav,MECH,4,Kinematics of Machinery,,100,Absent
+STU1119,Sai Yadav,MECH,4,Heat Transfer,,100,Absent
+STU1119,Sai Yadav,MECH,4,Applied Thermodynamics,,100,Absent
+STU1119,Sai Yadav,MECH,4,Machine Drawing,,100,Absent
+STU1119,Sai Yadav,MECH,4,Metrology & Instrumentation,,100,Absent
+STU1120,Meera Gupta,MECH,4,Kinematics of Machinery,89.0,100,Present
+STU1120,Meera Gupta,MECH,4,Heat Transfer,74.0,100,Present
+STU1120,Meera Gupta,MECH,4,Applied Thermodynamics,72.0,100,Present
+STU1120,Meera Gupta,MECH,4,Machine Drawing,84.0,100,Present
+STU1120,Meera Gupta,MECH,4,Metrology & Instrumentation,66.0,100,Present
+STU1003,Myra Jain,CSE,3,Discrete Mathematics,74.0,100,Present
+STU1026,Gaurav Kumar,CSE,4,Database Management Systems,82.0,100,Present
+STU1049,Karthik Kulkarni,ECE,4,Analog Circuits,82.0,100,Present
+STU1078,Sneha Saxena,IT,4,Data Communication,99.0,100,Present
+STU1103,Siddharth Deshmukh,MECH,3,Engineering Thermodynamics,86.0,100,Present

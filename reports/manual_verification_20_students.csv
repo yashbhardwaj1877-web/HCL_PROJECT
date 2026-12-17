@@ -1,0 +1,21 @@
+student_id,student_name,department,semester,subject_scores,valid_subjects,absent_subjects,manual_total_marks,manual_percentage,manual_grade,plsql_grade,dataset_grade,attendance_percentage,verification_status
+STU1001,Sai Saxena,CSE,3,96 | 95 | 97 | 96 | 96,5,0,480.0,96.0,A+,A+,A+,96.67,PASS
+STU1031,Sakshi Bansal,ECE,3,94 | 93 | 95 | 94 | 94,5,0,470.0,94.0,A+,A+,A+,95.0,PASS
+STU1061,Aditi Tiwari,IT,3,92 | 96 | 94 | 95 | 93,5,0,470.0,94.0,A+,A+,A+,93.33,PASS
+STU1016,Anika Mehta,CSE,4,91 | 90 | 92 | 91 | 91,5,0,455.0,91.0,A+,A+,A+,91.67,PASS
+STU1091,Riya Pandey,MECH,3,89 | 93 | 91 | 90 | 92,5,0,455.0,91.0,A+,A+,A+,93.33,PASS
+STU1005,Pranav Gupta,CSE,3,82 | 80 | 84 | 82 | 82,5,0,410.0,82.0,A,A,A,86.67,PASS
+STU1065,Kavya Malhotra,IT,3,81 | 83 | 82 | 79 | 85,5,0,410.0,82.0,A,A,A,88.33,PASS
+STU1014,Kiara Bhat,CSE,3,69 | 80 | AB | 84 | 77,4,1,310.0,77.5,B,B,B,90.0,PASS
+STU1044,Sai Nair,ECE,3,80 | 74 | AB | 79 | 88,4,1,321.0,80.25,A,A,A,86.67,PASS
+STU1028,Riya Verma,CSE,4,AB | AB | AB | AB | AB,0,5,N/A,N/A,AB,AB,AB,100.0,PASS
+STU1059,Karthik Patel,ECE,4,AB | AB | AB | AB | AB,0,5,N/A,N/A,AB,AB,AB,88.33,PASS
+STU1018,Simran Verma,CSE,4,97 | INV | 89 | 95 | 93,4,0,374.0,93.5,A+,A+,A+,98.33,PASS
+STU1078,Sneha Saxena,IT,4,INV | 90 | 92 | 99 | 77,4,0,358.0,89.5,A,A,A,98.33,PASS
+STU1011,Sneha Agarwal,CSE,3,64 | 49 | 52 | 84 | 54,5,0,303.0,60.6,C,C,C,65.0,PASS
+STU1041,Bhavna Pandey,ECE,3,59 | 61 | 53 | 59 | 64,5,0,296.0,59.2,D,D,D,50.0,PASS
+STU1021,Ishaan Bansal,CSE,4,34 | 38 | 31 | 36 | 35,5,0,174.0,34.8,F,F,F,58.33,PASS
+STU1051,Mayank Kumar,ECE,4,28 | 32 | 35 | 29 | 31,5,0,155.0,31.0,F,F,F,70.0,PASS
+STU1076,Pari Yadav,IT,4,39 | 36 | 38 | 37 | 35,5,0,185.0,37.0,F,F,F,48.33,PASS
+STU1101,Gaurav Bose,MECH,3,25 | 30 | 28 | 34 | 33,5,0,150.0,30.0,F,F,F,73.33,PASS
+STU1116,Aditi Mishra,MECH,4,38 | 39 | 37 | 40 | 37,5,0,191.0,38.2,F,F,F,71.67,PASS
